@@ -1,0 +1,83 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.d3 {
+    height: 300px;
+    width: 300px;
+    background-color: black;
+
+    position: absolute;
+    left: 0;
+    background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl7pJ8BfXJUsWLD4TYbULz2P9R9nOJRdJYSTYR-VX8R6PjjZGXyiTlneFiMJVdsuQN-CIr3T-th-DMhVYVpjsgwENdJcO2gnDJicmDVLLD&s=10");
+    background-repeat: no-repeat;    
+    background-size: cover;
+    background-position: center;
+}
+
+.d3:hover {
+    background-color: white;
+    border: 3px solid black;
+    height: 295px;
+    width: 295px;
+}
+
+.d2 {
+    height: 300px;
+    width: 300px;
+    background-color: black;
+
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl7pJ8BfXJUsWLD4TYbULz2P9R9nOJRdJYSTYR-VX8R6PjjZGXyiTlneFiMJVdsuQN-CIr3T-th-DMhVYVpjsgwENdJcO2gnDJicmDVLLD&s=10");
+    background-repeat: no-repeat;    
+    background-size: cover;
+    background-position: center;
+}
+
+.d2:hover {
+    background-color: white;
+    border: 3px solid black;
+    height: 295px;
+    width: 295px;
+}
+
+.d1 {
+    height: 600px;
+    width: 600px;
+    background-color: rgb(3, 180, 3);
+    position: relative;
+
+    z-index: 2;
+    
+
+}
+
+.d1:hover {
+    background-color: red;
+}
+
+.d4 {
+    height: 200px;
+    width: 350px;
+    background-color: rgb(119, 245, 119);
+    position: absolute;
+    right: 60%;
+    bottom: 55%;
+    
+}
+
+.d5 {
+    height: 300px;
+    width: 350px;
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    left: 60%;
+    bottom: 65%;
+    z-index: 3;
+    
+}
